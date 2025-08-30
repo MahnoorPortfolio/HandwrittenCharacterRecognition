@@ -1,6 +1,6 @@
 # Handwritten Character Recognition
 
-This project is a solution for the Handwritten Character Recognition task as part of the CodeAlpha Machine Learning Internship.
+This project is a solution for the Handwritten Character Recognition task as part of the Machine Learning Internship.
 
 ## Objective
 
